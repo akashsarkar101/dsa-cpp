@@ -6,7 +6,13 @@ I'm Akash Sarkar. This repo indexes the Codeforces problems I have solved in C++
 
 Highest-rated problem solved: **1900** (see table below).
 
-> Note: Codeforces' public API exposes submission metadata (problem, verdict, language, time/memory) but not the submitted source code, so this repo currently contains the solved-problems index. Original solution files (named `<contestId><index>.cpp`, hardest first) will be added separately.
+> Note: Codeforces' public API exposes submission metadata (problem, verdict, language, time/memory) but not the submitted source code, so the index above is generated from that metadata. Original solution files (named `<contestId><index>.cpp`) added so far:
+>
+> - [1365D.cpp](1365D.cpp) — Solve The Maze
+> - [1249E.cpp](1249E.cpp) — By Elevator or Stairs?
+> - [126B.cpp](126B.cpp) — Password
+>
+> Remaining solution files will be added gradually.
 
 ## Solved problems by rating
 
